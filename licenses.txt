@@ -1,0 +1,2 @@
+# Wasserrettung (Demo) - Lizenzliste. Format: <sha256-des-Schluessels> active|revoked
+# updated 2026-12-08T13:38:54
