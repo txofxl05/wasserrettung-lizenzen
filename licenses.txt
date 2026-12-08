@@ -1,3 +1,4 @@
-# updated 2026-12-08T13:40:06
+# updated 2026-12-08T13:41:58
 # Wasserrettung (Demo) - Lizenzliste. Format: <sha256-des-Schluessels> active|revoked
 0509387e4201b162cb08fe946fdc5fca4745a0bebbbe5763ac15ff1ac6102605 revoked
+aca067deeef14cf7bdc5a2420d9a22407fd760f9ec0bb79bf56affcf0c4c9987 active
